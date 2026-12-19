@@ -133,3 +133,36 @@ mark {
 .alert {
     margin-bottom: 0;
 }
+
+#carouselExampleAutoplaying .carousel-inner,
+#carouselExampleAutoplaying .carousel-item {
+    height: 120px;
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    #carouselExampleAutoplaying .carousel-inner,
+    #carouselExampleAutoplaying .carousel-item {
+        height: 430px;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+    #carouselExampleAutoplaying .carousel-inner,
+    #carouselExampleAutoplaying .carousel-item {
+        height: 430px;
+    }
+}
+
+#carouselExampleAutoplaying .card-body {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#carouselExampleAutoplaying figure {
+    width: 100%;
+    margin: 0;
+}
